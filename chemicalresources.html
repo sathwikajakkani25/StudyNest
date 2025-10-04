@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Study Nest — Chemical Engineering Resources</title>
+  <style>
+    :root{
+      --bg:#0f172a; --card:#0b1220; --accent:#0ea5e9; --muted:#94a3b8; --glass:rgba(255,255,255,0.03)
+    }
+    *{box-sizing:border-box}
+    body{
+      font-family:Arial,sans-serif; margin:0; min-height:100vh; background:linear-gradient(180deg,#071021 0%, #071827 60%); color:#e6eef8
+    }
+    .wrap{max-width:980px;margin:28px auto;padding:28px}
+    header{display:flex;align-items:center;gap:16px}
+    h1{font-size:22px;margin:0}
+    p.lead{color:var(--muted);margin:8px 0 22px}
+    .search{display:flex;gap:8px;margin-bottom:18px}
+    input[type=search]{flex:1;padding:10px 12px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:var(--card);color:inherit}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;padding:16px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    details{margin-bottom:10px;border-radius:8px;padding:10px;background:var(--glass);}
+    summary{cursor:pointer;outline:none;display:flex;justify-content:space-between;align-items:center;font-weight:600}
+    summary::-webkit-details-marker{display:none}
+    .badge{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px;font-size:13px;color:var(--muted)}
+    ul{margin:10px 0 0 18px;padding:0}
+    li{margin:6px 0}
+    .subtopics{color:var(--muted);font-size:14px;margin-top:6px}
+    .footer{margin-top:18px;color:var(--muted);font-size:13px}
+    @media (max-width:600px){.wrap{padding:16px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Study Nest — Chemical Engineering Resources (Year-wise)</h1>
+        <p class="lead">Click a year to expand. Use the search box to filter subjects.</p>
+      </div>
+      <div style="margin-left:auto" class="badge">Chemical • Yearwise</div>
+    </header>
+
+    <div class="search" role="search">
+      <input id="search" type="search" placeholder="Search subject or topic (e.g. 'Process Control', 'Thermodynamics')" aria-label="Search topics" />
+    </div>
+
+    <div class="card" id="accordion">
+
+      <!-- 1st Year -->
+      <details open data-year="1st">
+        <summary>
+          <span>1st Year — Common Foundation</span>
+          <span class="badge">Semester 1–2</span>
+        </summary>
+        <ul>
+          <li><strong>Mathematics – I</strong><div class="subtopics">Calculus, Differential Equations, Linear Algebra</div></li>
+          <li><strong>Mathematics – II</strong><div class="subtopics">Vector Calculus, Probability, Laplace Transforms</div></li>
+          <li><strong>Engineering Physics</strong><div class="subtopics">Mechanics, Optics, Materials</div></li>
+          <li><strong>Engineering Chemistry</strong><div class="subtopics">Organic & Inorganic Chemistry, Polymers, Corrosion</div></li>
+          <li><strong>Basic Electrical & Electronics Engineering</strong></li>
+          <li><strong>Engineering Mechanics</strong><div class="subtopics">Statics, Dynamics, Free-body diagrams</div></li>
+          <li><strong>Problem-Solving & Programming (C / Python)</strong></li>
+          <li><strong>English / Communication Skills</strong></li>
+          <li><strong>Environmental Science</strong></li>
+          <li><strong>Engineering Graphics / Drawing</strong></li>
+        </ul>
+      </details>
+
+      <!-- 2nd Year -->
+      <details data-year="2nd">
+        <summary>
+          <span>2nd Year — Core Chemical</span>
+          <span class="badge">Semester 3–4</span>
+        </summary>
+        <ul>
+          <li><strong>Thermodynamics</strong><div class="subtopics">Laws of Thermodynamics, Energy Balances, Phase Equilibria</div></li>
+          <li><strong>Fluid Mechanics & Fluid Flow</strong><div class="subtopics">Fluid Properties, Bernoulli, Laminar/Turbulent Flow</div></li>
+          <li><strong>Heat & Mass Transfer</strong></li>
+          <li><strong>Material & Energy Balances</strong></li>
+          <li><strong>Chemical Process Calculations</strong></li>
+          <li><strong>Process Instrumentation & Control Basics</strong></li>
+          <li><strong>Mechanical Operations</strong></li>
+          <li><strong>Chemical Engineering Laboratory</strong></li>
+        </ul>
+      </details>
+
+      <!-- 3rd Year -->
+      <details data-year="3rd">
+        <summary>
+          <span>3rd Year — Advanced Core</span>
+          <span class="badge">Semester 5–6</span>
+        </summary>
+        <ul>
+          <li><strong>Reaction Engineering</strong><div class="subtopics">Kinetics, Reactor Design, Catalysis</div></li>
+          <li><strong>Process Control</strong><div class="subtopics">PID Control, Stability, Process Dynamics</div></li>
+          <li><strong>Separation Processes</strong><div class="subtopics">Distillation, Absorption, Extraction, Filtration</div></li>
+          <li><strong>Chemical Process Equipment Design</strong></li>
+          <li><strong>Plant Design & Economics</strong></li>
+          <li><strong>Process Safety & Hazard Analysis</strong></li>
+          <li><strong>Transport Phenomena</strong></li>
+        </ul>
+      </details>
+
+      <!-- 4th Year -->
+      <details data-year="4th">
+        <summary>
+          <span>4th Year — Electives & Projects</span>
+          <span class="badge">Semester 7–8</span>
+        </summary>
+        <ul>
+          <li><strong>Advanced Reaction Engineering</strong></li>
+          <li><strong>Biochemical Engineering</strong></li>
+          <li><strong>Polymer Technology</strong></li>
+          <li><strong>Environmental Engineering & Pollution Control</strong></li>
+          <li><strong>Process Optimization</strong></li>
+          <li><strong>Electives</strong><div class="subtopics">Renewable Energy, Nanotechnology, Computational Fluid Dynamics (CFD)</div></li>
+          <li><strong>Major Project / Internship</strong></li>
+          <li><strong>Seminar & Technical Paper Presentation</strong></li>
+        </ul>
+      </details>
+
+    </div>
+
+    <div class="footer">Tip: Use the browser's "Find" (Ctrl/Cmd+F) or the search box above to quickly locate a subject.</div>
+  </div>
+
+  <script>
+    const search = document.getElementById('search');
+    search.addEventListener('input', (e)=>{
+      const q = e.target.value.trim().toLowerCase();
+      const details = document.querySelectorAll('#accordion details');
+      details.forEach(d=>{
+        const text = d.textContent.toLowerCase();
+        if(!q) { d.style.display='block'; return; }
+        d.style.display = text.includes(q) ? 'block' : 'none';
+      });
+    });
+  </script>
+</body>
+</html>

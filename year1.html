@@ -1,0 +1,450 @@
+<!-- Save this file as year1.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Study Nest — B.Tech 1st Year Syllabus & Important Questions</title>
+  <style>
+    :root{
+      --bg1: linear-gradient(135deg,#ffecd2,#fcb69f);
+      --card: #ffffff;
+      --accent:#6a11cb;
+      --accent-2:#2575fc;
+      --muted:#666;
+      --glass: rgba(255,255,255,0.85);
+      --radius:14px;
+      --shadow: 0 10px 30px rgba(10,10,30,0.12);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg1);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      color:#222;
+      padding:28px;
+    }
+
+    header{
+      max-width:1100px;
+      margin:0 auto 24px;
+      display:flex;
+      align-items:center;
+      gap:18px;
+    }
+    .logo {
+      width:76px;
+      height:76px;
+      background: linear-gradient(180deg,var(--accent),var(--accent-2));
+      border-radius:14px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      font-weight:800;
+      font-size:22px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.18);
+    }
+    header h1{
+      margin:0;
+      font-size:28px;
+      line-height:1.05;
+    }
+    header p{ margin:2px 0 0; color:var(--muted); }
+
+    .container{
+      max-width:1100px;
+      margin: 0 auto;
+      display:grid;
+      grid-template-columns: 1fr 380px;
+      gap:24px;
+    }
+
+    /* left: main content */
+    .main {
+      background: var(--glass);
+      border-radius:var(--radius);
+      padding:20px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(4px);
+    }
+    .year-title {
+      display:flex;
+      align-items:center;
+      gap:12px;
+      margin-bottom:12px;
+    }
+    .year-title h2{
+      margin:0;
+      color:var(--accent-2);
+    }
+    .intro {
+      color: #333;
+      margin-bottom:18px;
+    }
+
+    .subjects {
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+      gap:14px;
+    }
+
+    .subject-card{
+      background: var(--card);
+      border-radius:12px;
+      padding:14px;
+      box-shadow: 0 6px 18px rgba(20,20,50,0.06);
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .subject-card:hover{ transform: translateY(-6px); box-shadow: 0 14px 34px rgba(20,20,50,0.12); }
+
+    .subject-top{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      margin-bottom:10px;
+    }
+    .emoji {
+      font-size:34px;
+      width:56px;
+      height:56px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      border-radius:10px;
+      background: linear-gradient(180deg, #fff, #fafafa);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.04);
+    }
+    .subject-top h3{ margin:0; font-size:18px; color:#0b3b66; }
+    .subject-top p{ margin:0; font-size:13px; color:var(--muted); }
+
+    .small-list { margin:10px 0 0; padding-left:18px; color:#333; }
+    .small-list li{ margin:8px 0; line-height:1.45; }
+
+    .subject-actions{
+      margin-top:12px;
+      display:flex;
+      gap:8px;
+      flex-wrap:wrap;
+    }
+    .btn {
+      display:inline-block;
+      padding:8px 10px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:600;
+      font-size:13px;
+      cursor:pointer;
+    }
+    .btn-pdf { background: linear-gradient(90deg,#6a11cb,#2575fc); color:white; box-shadow: 0 6px 18px rgba(100,80,200,0.18); }
+    .btn-imp { background:#ffb86b; color:#5a2b00; }
+    .btn-mind { background:#9be15d; color:#0a3b00; }
+    .btn-flow { background:#7ad6ff; color:#022b3a; }
+
+    /* right sidebar */
+    .sidebar {
+      background: var(--glass);
+      border-radius:var(--radius);
+      padding:18px;
+      box-shadow: var(--shadow);
+      height:fit-content;
+    }
+    .sidebar h4{ margin:0 0 10px; color:var(--accent); }
+    .notice {
+      background: linear-gradient(90deg,#fff,#ffffffcc);
+      border-radius:10px;
+      padding:12px;
+      margin-bottom:12px;
+      color:#123;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.04);
+    }
+    .download {
+      display:flex;
+      gap:10px;
+      flex-direction:column;
+    }
+    .download a {
+      text-decoration:none;
+      padding:10px 12px;
+      border-radius:10px;
+      background: linear-gradient(90deg,#2575fc,#6a11cb);
+      color:white;
+      font-weight:700;
+      text-align:center;
+      box-shadow: 0 8px 20px rgba(60,60,120,0.12);
+    }
+    footer.small{
+      margin-top:18px;
+      font-size:13px;
+      color:var(--muted);
+      text-align:center;
+    }
+
+    /* responsive */
+    @media (max-width:980px){
+      .container{ grid-template-columns: 1fr; }
+      header{ justify-content:center; text-align:center; flex-direction:column; gap:8px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">SN</div>
+    <div>
+      <h1>Study Nest</h1>
+      <p>Bright, simple B.Tech 1st-year syllabus & important questions — friendly for students ✨</p>
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- MAIN -->
+    <main class="main" role="main">
+      <div class="year-title">
+        <h2>🎓 B.Tech — 1st Year (Syllabus & Important Questions)</h2>
+      </div>
+
+      <p class="intro">Below are the main subjects typically covered in the first year of B.Tech. Each card contains the syllabus outline and a set of carefully chosen important questions to practise. Use the buttons to link to downloadable PDFs / mind maps / flowcharts (placeholders).</p>
+
+      <section class="subjects" aria-label="First year subjects">
+
+        <!-- Mathematics -->
+        <article class="subject-card" id="maths">
+          <div class="subject-top">
+            <div class="emoji">➗</div>
+            <div>
+              <h3>Mathematics - I & II</h3>
+              <p>Calculus, Linear Algebra, Differential Equations, Probability</p>
+            </div>
+          </div>
+
+          <h4 style="margin:8px 0 6px;color:#0b3b66">📚 Syllabus (quick)</h4>
+          <ul class="small-list">
+            <li>Limits, Continuity, Differentiability, Taylor series</li>
+            <li>Multiple integrals, Applications of integrals</li>
+            <li>Linear algebra: Matrices, Determinants, Eigenvalues</li>
+            <li>Differential equations: 1st & 2nd order, Laplace transforms</li>
+            <li>Probability distributions & expected value</li>
+          </ul>
+
+          <h4 style="margin:12px 0 6px;color:#0b3b66">❓ Important Questions</h4>
+          <ul class="small-list">
+            <li>Solve dy/dx + P(x)y = Q(x) using integrating factor for given P,Q.</li>
+            <li>Find eigenvalues & eigenvectors of a 2×2 matrix and interpret.</li>
+            <li>Evaluate definite integrals using substitution and parts (example problems).</li>
+            <li>Compute Laplace transform of sin(at) and use it to solve a DE.</li>
+          </ul>
+
+          <div class="subject-actions">
+            <a class="btn btn-pdf" href="#" title="Download Maths Notes (placeholder)">📥 Download PDF</a>
+            <a class="btn btn-imp" href="#" title="Important Questions PDF (placeholder)">❗Important Qs</a>
+            <a class="btn btn-mind" href="#" title="Mind Map (placeholder)">🧠 Mind Map</a>
+            <a class="btn btn-flow" href="#" title="Flowchart (placeholder)">🔁 Flowchart</a>
+          </div>
+        </article>
+
+        <!-- Physics -->
+        <article class="subject-card" id="physics">
+          <div class="subject-top">
+            <div class="emoji">🔭</div>
+            <div>
+              <h3>Engineering Physics</h3>
+              <p>Mechanics, Waves, Optics, Modern Physics</p>
+            </div>
+          </div>
+
+          <h4 style="margin:8px 0 6px;color:#0b3b66">📚 Syllabus (quick)</h4>
+          <ul class="small-list">
+            <li>Newtonian mechanics, Energy & momentum applications</li>
+            <li>Oscillations & wave motion</li>
+            <li>Geometrical & wave optics</li>
+            <li>Semiconductor basics & modern physics intro</li>
+          </ul>
+
+          <h4 style="margin:12px 0 6px;color:#0b3b66">❓ Important Questions</h4>
+          <ul class="small-list">
+            <li>Derive equations of motion for simple harmonic motion and practical examples.</li>
+            <li>Explain Young’s double-slit experiment and calculate fringe spacing.</li>
+            <li>Discuss band theory qualitatively — conductor vs semiconductor.</li>
+          </ul>
+
+          <div class="subject-actions">
+            <a class="btn btn-pdf" href="#">📥 Download PDF</a>
+            <a class="btn btn-imp" href="#">❗Important Qs</a>
+            <a class="btn btn-mind" href="#">🧠 Mind Map</a>
+            <a class="btn btn-flow" href="#">🔁 Flowchart</a>
+          </div>
+        </article>
+
+        <!-- Chemistry -->
+        <article class="subject-card" id="chemistry">
+          <div class="subject-top">
+            <div class="emoji">⚗️</div>
+            <div>
+              <h3>Engineering Chemistry</h3>
+              <p>Physical & Organic Chemistry basics for engineers</p>
+            </div>
+          </div>
+
+          <h4 style="margin:8px 0 6px;color:#0b3b66">📚 Syllabus (quick)</h4>
+          <ul class="small-list">
+            <li>Chemical bonding, reaction rates, catalysis</li>
+            <li>Polymers, corrosion, water treatment basics</li>
+            <li>Electrochemistry & instrumentation basics</li>
+          </ul>
+
+          <h4 style="margin:12px 0 6px;color:#0b3b66">❓ Important Questions</h4>
+          <ul class="small-list">
+            <li>Explain polymerization methods with examples found in engineering.</li>
+            <li>Describe corrosion prevention techniques used in structures.</li>
+            <li>Calculate cell potential for a simple electrochemical cell.</li>
+          </ul>
+
+          <div class="subject-actions">
+            <a class="btn btn-pdf" href="#">📥 Download PDF</a>
+            <a class="btn btn-imp" href="#">❗Important Qs</a>
+            <a class="btn btn-mind" href="#">🧠 Mind Map</a>
+            <a class="btn btn-flow" href="#">🔁 Flowchart</a>
+          </div>
+        </article>
+
+        <!-- Programming in C -->
+        <article class="subject-card" id="cprog">
+          <div class="subject-top">
+            <div class="emoji">💻</div>
+            <div>
+              <h3>Programming for Problem Solving (C)</h3>
+              <p>Basic programming: logic, loops, functions, arrays</p>
+            </div>
+          </div>
+
+          <h4 style="margin:8px 0 6px;color:#0b3b66">📚 Syllabus (quick)</h4>
+          <ul class="small-list">
+            <li>Variables, control statements, loops</li>
+            <li>Functions, recursion, arrays & pointers</li>
+            <li>Basic data structures: arrays, strings, structures</li>
+            <li>File operations (intro)</li>
+          </ul>
+
+          <h4 style="margin:12px 0 6px;color:#0b3b66">❓ Important Questions</h4>
+          <ul class="small-list">
+            <li>Write a C program to reverse a string without using library functions.</li>
+            <li>Implement factorial using recursion and iterative method — compare.</li>
+            <li>Explain pointers with an example passing an array to a function.</li>
+          </ul>
+
+          <div class="subject-actions">
+            <a class="btn btn-pdf" href="#">📥 Code Samples (ZIP)</a>
+            <a class="btn btn-imp" href="#">❗Important Qs</a>
+            <a class="btn btn-mind" href="#">🧠 Mind Map</a>
+            <a class="btn btn-flow" href="#">🔁 Flowchart</a>
+          </div>
+        </article>
+
+        <!-- Engg Graphics -->
+        <article class="subject-card" id="graphics">
+          <div class="subject-top">
+            <div class="emoji">📐</div>
+            <div>
+              <h3>Engineering Graphics</h3>
+              <p>Technical drawing & visualization basics</p>
+            </div>
+          </div>
+
+          <h4 style="margin:8px 0 6px;color:#0b3b66">📚 Syllabus (quick)</h4>
+          <ul class="small-list">
+            <li>Orthographic projection, Isometric drawings</li>
+            <li>Sectional views, Dimensioning standards</li>
+            <li>Introduction to CAD concepts</li>
+          </ul>
+
+          <h4 style="margin:12px 0 6px;color:#0b3b66">❓ Important Questions</h4>
+          <ul class="small-list">
+            <li>Draw orthographic front, top, and side views for a simple object.</li>
+            <li>Explain sectioning and give examples where helpful in design.</li>
+          </ul>
+
+          <div class="subject-actions">
+            <a class="btn btn-pdf" href="#">📥 Sample Drawings (PDF)</a>
+            <a class="btn btn-imp" href="#">❗Important Qs</a>
+            <a class="btn btn-mind" href="#">🧠 Mind Map</a>
+            <a class="btn btn-flow" href="#">🔁 Flowchart</a>
+          </div>
+        </article>
+
+        <!-- Basic EEE -->
+        <article class="subject-card" id="eee">
+          <div class="subject-top">
+            <div class="emoji">🔌</div>
+            <div>
+              <h3>Basic Electrical & Electronics Engineering</h3>
+              <p>Fundamentals for circuits & devices</p>
+            </div>
+          </div>
+
+          <h4 style="margin:8px 0 6px;color:#0b3b66">📚 Syllabus (quick)</h4>
+          <ul class="small-list">
+            <li>Ohm’s law, circuit analysis, Kirchhoff’s laws</li>
+            <li>Diodes, transistors — basic characteristics</li>
+            <li>AC fundamentals, single-phase circuits</li>
+          </ul>
+
+          <h4 style="margin:12px 0 6px;color:#0b3b66">❓ Important Questions</h4>
+          <ul class="small-list">
+            <li>Solve simple DC circuits using Kirchhoff’s laws (example).</li>
+            <li>Explain transistor as a switch and basic amplifier idea.</li>
+          </ul>
+
+          <div class="subject-actions">
+            <a class="btn btn-pdf" href="#">📥 Circuit Notes (PDF)</a>
+            <a class="btn btn-imp" href="#">❗Important Qs</a>
+            <a class="btn btn-mind" href="#">🧠 Mind Map</a>
+            <a class="btn btn-flow" href="#">🔁 Flowchart</a>
+          </div>
+        </article>
+
+      </section>
+
+      <p style="margin-top:18px;color:var(--muted); font-size:14px;">
+        Tip: Click the <strong>Important Qs</strong> and <strong>Mind Map</strong> buttons to download or view printable resources — replace the placeholder `href="#"` links with your actual PDF / image file URLs (e.g., <code>pdfs/maths_notes.pdf</code> or <code>images/maths_mindmap.png</code>).
+      </p>
+
+    </main>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" aria-label="Sidebar">
+      <h4>✨ Quick Actions</h4>
+
+      <div class="notice">
+        <strong>Download full 1st year pack</strong>
+        <p style="margin:6px 0 0; color:var(--muted);">Includes combined syllabus, important Qs and mind maps (single ZIP/PDF).</p>
+      </div>
+
+      <div class="download">
+        <a href="#" title="Download full syllabus (placeholder)">📥 Full Syllabus PDF</a>
+        <a href="#" title="Download important questions (placeholder)">📥 Important Questions PDF</a>
+        <a href="#" title="Download mind maps (placeholder)">🧠 Mind Maps ZIP</a>
+      </div>
+
+      <div style="margin-top:16px;">
+        <h4 style="margin-bottom:8px">🧭 Navigation</h4>
+        <p style="margin:0 0 10px; color:var(--muted);">Go to:</p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <a href="index.html" style="text-decoration:none;padding:8px 10px;border-radius:8px;background:#fff;color:#0073e6;font-weight:700;">🏠 Home</a>
+          <a href="courses.html" style="text-decoration:none;padding:8px 10px;border-radius:8px;background:#fff;color:#0073e6;font-weight:700;">📚 Courses</a>
+          <a href="resources.html" style="text-decoration:none;padding:8px 10px;border-radius:8px;background:#fff;color:#0073e6;font-weight:700;">🗂 Resources</a>
+        </div>
+      </div>
+
+      <footer class="small">
+        © 2025 Study Nest • Built with ❤️ for students
+      </footer>
+    </aside>
+
+  </div>
+
+</body>
+</html>
